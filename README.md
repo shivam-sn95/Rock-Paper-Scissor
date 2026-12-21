@@ -1,5 +1,5 @@
 # Rock-Paper-Scissor
-A rock paper scissor game logic developed using python
+A rock paper scissor game logic developed using python and java seperately.
 
 HOW TO PLAY
 After running the code, you have to enter your choice (rock, paper, scissor) and then press enter the result will be announced bellow as (You Win! or It's a Draw or Computer Wins).
